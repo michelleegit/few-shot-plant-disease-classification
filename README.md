@@ -134,3 +134,14 @@ Abra o arquivo `notebooks/few_shot_plant_disease_classification.ipynb` no Jupyte
 - A rede backbone permanece congelada.
 - Os pesos de projeção do mecanismo de atenção são inicializados e mantidos fixos; não há treinamento desses parâmetros.
 - Os resultados apresentados correspondem à configuração experimental descrita neste repositório.
+
+
+## Equipe
+
+Projeto desenvolvido em grupo por 5 estudantes de Ciência da Computação da UFOP.
+
+**Integrantes:** Ana Clara, Ana Paula, Guilherme Jesus, Michelle de Oliveira Pinheiro e Otávio.
+
+### Minha contribuição
+
+- (descreva aqui o que você fez)
