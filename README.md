@@ -138,10 +138,7 @@ Abra o arquivo `notebooks/few_shot_plant_disease_classification.ipynb` no Jupyte
 
 ## Equipe
 
-Projeto desenvolvido em grupo por 5 estudantes de Ciência da Computação da UFOP.
+Projeto desenvolvido em grupo por 5 estudantes de Ciência da Computação da UFOP para a disciplina de Processamento de Imagens.
 
-**Integrantes:** Ana Clara, Ana Paula, Guilherme Jesus, Michelle de Oliveira Pinheiro e Otávio.
+**Integrantes:** Ana Clara Esperanca, Ana Paula Tadin, Guilherme Jesus, Michelle de Oliveira e Otávio Alves.
 
-### Minha contribuição
-
-- (descreva aqui o que você fez)
